@@ -1,0 +1,6 @@
+target/
+tools/
+*.log
+.~*.lock
+WORKSHOP_LISTING.md
+

@@ -1,0 +1,15 @@
+{
+  "entry": "generate-wing",
+  "params": {
+    "print_mode": "smooth_skin",
+    "wall_thickness_mm": 0.45,
+    "rib_wall_mm": 0.45,
+    "root_naca": "2412",
+    "span_mm": 200.0,
+    "root_chord_mm": 180.0,
+    "tip_chord_mm": 180.0,
+    "spar_dia_mm": 6.2,
+    "enable_servo": true,
+    "joiner_lip_mm": 5.0
+  }
+}

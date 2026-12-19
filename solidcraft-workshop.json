@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "print-wing-generator",
+  "name": "PRINT WING GENERATOR",
+  "kind": "plugin",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "min_app_version": "0.66.0",
+  "summary": "Parametric 3D-printable RC wing generator (straight, swept, tapered, dual-NACA Loft) with Spiral Vase Mode and Smooth Skin (1-Wall) geodesic ribs.",
+  "description": "README.md",
+  "category": "generators",
+  "tags": [
+    "rc-plane",
+    "wing",
+    "airfoil",
+    "naca",
+    "3d-printing",
+    "vase-mode",
+    "aerodynamics"
+  ],
+  "permissions": [
+    "commands:sketch",
+    "commands:solid",
+    "commands:browser"
+  ],
+  "files": [
+    {
+      "asset": "print-wing-generator-1.0.0.zip",
+      "role": "package"
+    },
+    {
+      "path": "cover.png",
+      "role": "image"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "entry": "generate-wing",
+  "params": {
+    "print_mode": "vase",
+    "root_naca": "2412",
+    "span_mm": 200.0,
+    "root_chord_mm": 180.0,
+    "tip_chord_mm": 180.0,
+    "spar_dia_mm": 6.2,
+    "enable_servo": true
+  }
+}
